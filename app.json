@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "My App",
+    "slug": "my-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.oryqen.myapp",
+      "versionCode": 1
+    },
+    "ios": {
+      "bundleIdentifier": "com.oryqen.myapp"
+    }
+  }
+}
